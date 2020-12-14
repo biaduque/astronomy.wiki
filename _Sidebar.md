@@ -1,4 +1,4 @@
-# Menu Stars And Exoplanets
+# 🪐 Menu Stars And Exoplanets 🪐
 ***
 ### _Apresentação_
 * [Home]
