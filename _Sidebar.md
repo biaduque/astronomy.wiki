@@ -5,8 +5,10 @@
 ### _Conteúdo_
 * [⭐Classes]
 * [⭐Casos de Uso]
+* [⭐Rodando o Executável]
 
 
 [⭐Home]: https://github.com/biaduque/astronomy/wiki
 [⭐Classes]: https://github.com/biaduque/astronomy/wiki/Classes
 [⭐Casos de Uso]: https://github.com/biaduque/astronomy/wiki/Casos-de-Uso
+[⭐Rodando o Executável]: https://github.com/biaduque/astronomy/wiki/Usando-o-Execut%C3%A1vel
