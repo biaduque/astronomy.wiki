@@ -9,7 +9,7 @@ Confira nosso site para mais informações: [clique aqui!](https://www.starsande
 ## Stars and Exoplanets Project
 Developed in order to promote and facilitate programs that generate the light curve of a Host Star with Exoplanets orbiting.
 <br>
-Check out our website for more information: [clique aqui!](https://www.starsandexoplanets.org/)
+Check out our website for more information: [click here!](https://www.starsandexoplanets.org/)
 </br>
 
 <p align="center">
