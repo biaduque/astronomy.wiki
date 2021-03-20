@@ -18,7 +18,9 @@ _Before starting testing, remember to install the following libraries:_
 * matplotlib
 
 
-*** ⚠️⚠️⚠️⚠️ Atention ⚠️⚠️⚠️⚠️
+*** 
+
+⚠️⚠️⚠️⚠️ Atention ⚠️⚠️⚠️⚠️
 
 Se já está familiarizado com programação em python, utilize a versão "main_para_programadores.py" para a melhor otimização do processo.
 <br>
