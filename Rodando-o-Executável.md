@@ -10,7 +10,7 @@ Essa é a tela inicial do aplicativo, aqui colocaremos algumas informações bá
 
 </br>
 
-Pesquise por “K “ou “Kepler” e diversas aparecerão como sugestão.Você também pode optar pelo arquivo disponibilizado para você na mesma pasta onde o programa foi baixado, chamado “LEIA Parâmetros para teste”. 
+Pesquise por “K “ou “Kepler” e diversas estrelas aparecerão como sugestão. Você também pode optar pelo arquivo disponibilizado para você na mesma pasta onde o programa foi baixado, chamado “LEIA Parâmetros para teste”. 
 Nesse tutorial, utilizaremos os parâmetros do planeta “Kepler 17”. 
 Lembre-se de sempre representar os números fracionários com “ . “ e não “,”. 
 
